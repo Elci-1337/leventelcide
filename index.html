@@ -146,7 +146,8 @@
       "addressLocality": "Dubai",
       "addressCountry": "AE"
     },
-    "areaServed": ["DE", "AT", "CH"]
+    "areaServed": ["DE", "AT", "CH"],
+    "sameAs": ["https://www.linkedin.com/in/levent-elci-solutions/"]
   },
   {
     "@context": "https://schema.org",
@@ -165,6 +166,7 @@
     "jobTitle": "AI-Visibility Operator",
     "worksFor": { "@type": "Organization", "name": "LeventElci.de" },
     "url": "https://leventelci.de/",
+    "sameAs": ["https://www.linkedin.com/in/levent-elci-solutions/"],
     "knowsAbout": [
       "AI Visibility",
       "Offpage SEO",
@@ -791,9 +793,7 @@
       Welche Offpage-Muster die zitierten Quellen gemeinsam haben.
     </p>
 
-    <form class="mt-10 mx-auto max-w-[480px] text-left"
-          action="EMAIL_PLACEHOLDER"
-          method="POST">
+    <form id="study-form" class="mt-10 mx-auto max-w-[480px] text-left">
       <div class="flex flex-col sm:flex-row border border-divdark rounded-[4px] overflow-hidden">
         <label for="study-email" class="sr-only">Email-Adresse</label>
         <input id="study-email" name="email" type="email" required
@@ -804,7 +804,7 @@
           Report vormerken
         </button>
       </div>
-      <p class="mt-4 mono text-[12px] text-white/45 leading-relaxed text-center">
+      <p id="study-form-status" class="mt-4 mono text-[12px] text-white/45 leading-relaxed text-center">
         Erscheint Q3 2026. Vormerkungen erhalten den Report 7 Tage vor öffentlichem Launch.
         Kein Newsletter, kein Spam, eine Mail wenn der Report da ist.
       </p>
@@ -981,9 +981,9 @@
       <div>
         <p class="eyebrow text-white/45">LEGAL</p>
         <ul class="mt-5 space-y-3 text-sm">
-          <li><a href="IMPRESSUM_URL" class="text-white/80 hover:text-accent transition">Impressum</a></li>
-          <li><a href="DATENSCHUTZ_URL" class="text-white/80 hover:text-accent transition">Datenschutz</a></li>
-          <li><a href="AGB_URL" class="text-white/80 hover:text-accent transition">AGB</a></li>
+          <li><a href="/impressum.html" class="text-white/80 hover:text-accent transition">Impressum</a></li>
+          <li><a href="/datenschutz.html" class="text-white/80 hover:text-accent transition">Datenschutz</a></li>
+          <li><a href="/agb.html" class="text-white/80 hover:text-accent transition">AGB</a></li>
         </ul>
       </div>
 
@@ -991,7 +991,7 @@
         <p class="eyebrow text-white/45">KONTAKT</p>
         <ul class="mt-5 space-y-3 text-sm">
           <li>
-            <a href="LINKEDIN_URL_PLACEHOLDER" target="_blank" rel="noopener"
+            <a href="https://www.linkedin.com/in/levent-elci-solutions/" target="_blank" rel="noopener"
                class="inline-flex items-center gap-3 text-white/80 hover:text-accent transition">
               <i data-lucide="linkedin" class="w-5 h-5"></i> LinkedIn
             </a>
@@ -1083,6 +1083,30 @@
           btn.setAttribute('aria-expanded', 'true');
         }
       });
+    });
+  })();
+
+  // -- Study email signup -> mailto handoff to info@leventelci.de --
+  (function () {
+    var form = document.getElementById('study-form');
+    if (!form) return;
+    var status = document.getElementById('study-form-status');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var email = (document.getElementById('study-email').value || '').trim();
+      if (!email) return;
+      var subject = 'AI-Visibility-Benchmark DACH 2026 – Vorab-Zugang';
+      var body =
+        'Bitte für den AI-Visibility-Offpage-Benchmark DACH 2026 vormerken.\n\n' +
+        'E-Mail: ' + email + '\n';
+      window.location.href =
+        'mailto:info@leventelci.de?subject=' + encodeURIComponent(subject) +
+        '&body=' + encodeURIComponent(body);
+      if (status) {
+        status.textContent = 'Mail-Entwurf geöffnet. Bitte abschicken — wir bestätigen die Vormerkung manuell.';
+        status.classList.remove('text-white/45');
+        status.classList.add('text-accent');
+      }
     });
   })();
 
