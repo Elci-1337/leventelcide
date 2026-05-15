@@ -5,8 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#000000" />
 
-<title>AI-Visibility-Operator für Pharma & Health DACH | LeventElci.de</title>
-<meta name="description" content="LeventElci.de macht DACH-Pharma- und Health-Brands in ChatGPT, Perplexity und Gemini als empfohlene Quelle sichtbar. EFSA- und HWG-konform. Messbarer Visibility-Lift in 90 Tagen." />
+<!-- ============================================================
+  PRIMARY META
+============================================================ -->
+<title>AI-Visibility Offpage-Operator für DACH | LeventElci.de</title>
+<meta name="description" content="Skaliertes Brand-Mention- und Citation-Building für AI-Visibility in ChatGPT, Perplexity & Co. White-Label für Agenturen, Full-Service für Brands. 165 redaktionelle Domains." />
 <meta name="author" content="Levent Elci" />
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
 <link rel="canonical" href="https://leventelci.de/" />
@@ -14,22 +17,24 @@
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="LeventElci.de" />
-<meta property="og:title" content="AI-Visibility-Operator für Pharma & Health DACH | LeventElci.de" />
-<meta property="og:description" content="Wir machen DACH-Pharma-Brands in ChatGPT, Perplexity und Gemini als empfohlene Quelle sichtbar — EFSA- und HWG-konform, mit messbarem Visibility-Lift in 90 Tagen." />
+<meta property="og:title" content="AI-Visibility Offpage-Operator für DACH | LeventElci.de" />
+<meta property="og:description" content="Skaliertes Brand-Mention- und Citation-Building für AI-Visibility in ChatGPT, Perplexity & Co. White-Label für Agenturen, Full-Service für Brands." />
 <meta property="og:url" content="https://leventelci.de/" />
 <meta property="og:locale" content="de_DE" />
 <meta property="og:image" content="https://leventelci.de/og-image.jpg" />
 
-<!-- Twitter / X -->
+<!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="AI-Visibility-Operator für Pharma & Health DACH" />
-<meta name="twitter:description" content="Wenn ChatGPT eure Marke nicht empfiehlt, kauft sie keiner mehr. Messbarer Visibility-Lift in 90 Tagen." />
+<meta name="twitter:title" content="AI-Visibility Offpage-Operator für DACH" />
+<meta name="twitter:description" content="Skaliertes Brand-Mention- und Citation-Building für ChatGPT, Perplexity, Claude und Gemini. 165 redaktionelle Domains." />
 <meta name="twitter:image" content="https://leventelci.de/og-image.jpg" />
 
-<!-- Fonts -->
+<!-- ============================================================
+  FONTS + LIBRARIES
+============================================================ -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 
 <!-- Tailwind CDN -->
 <script src="https://cdn.tailwindcss.com"></script>
@@ -38,289 +43,262 @@
     theme: {
       extend: {
         colors: {
-          ink: '#0A0A0A',
-          paper: '#FAFAFA',
-          accent: '#FE7520',
-          divline: '#262626',
-          divlight: '#E5E5E5'
+          ink:       '#0A0A0A',
+          inksub:    '#525252',
+          paper:     '#FAFAFA',
+          accent:    '#FE7520',
+          subtext:   '#A3A3A3',
+          divdark:   '#262626',
+          divlight:  '#E5E5E5'
         },
         fontFamily: {
           sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
           mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace']
+        },
+        letterSpacing: {
+          eyebrow: '0.15em',
+          mono:    '0.02em'
         }
       }
     }
   }
 </script>
 
+<!-- Calendly assets -->
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet" />
+<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+
 <!-- Lucide Icons -->
-<script src="https://unpkg.com/lucide@latest"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
 
 <style>
-  html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
-  body { font-family: 'Inter', system-ui, sans-serif; }
-  .mono { font-family: 'JetBrains Mono', monospace; }
-  /* tighter heading tracking */
-  h1, h2, h3 { letter-spacing: -0.02em; }
-  /* accordion */
-  details > summary { list-style: none; cursor: pointer; }
-  details > summary::-webkit-details-marker { display: none; }
-  details[open] .faq-plus { transform: rotate(45deg); }
-  .faq-plus { transition: transform 200ms ease; }
-  /* calendly host */
-  .calendly-inline-widget { min-width: 320px; height: 720px; background: #000; }
-  /* hide noisy scrollbars on horizontal tile rows on mobile */
-  .no-scrollbar::-webkit-scrollbar { display: none; }
-  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  html { scroll-behavior: smooth; scroll-padding-top: 80px; -webkit-font-smoothing: antialiased; }
+  body { font-family: 'Inter', system-ui, sans-serif; font-feature-settings: "ss01","cv11"; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; letter-spacing: 0.02em; }
+  h1, h2 { letter-spacing: -0.02em; }
+  h1 { line-height: 1.05; }
+  h2 { letter-spacing: -0.015em; }
+  .eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 13px; text-transform: uppercase; letter-spacing: 0.15em; }
+
+  /* FAQ accordion */
+  .faq-item { border-bottom: 1px solid #E5E5E5; }
+  .faq-trigger { width: 100%; display: flex; align-items: flex-start; justify-content: space-between; gap: 1.5rem; padding: 28px 0; text-align: left; cursor: pointer; }
+  .faq-trigger:hover h3 { color: #FE7520; }
+  .faq-body { max-height: 0; overflow: hidden; transition: max-height 280ms ease, padding 280ms ease; }
+  .faq-item.open .faq-body { max-height: 800px; padding-bottom: 28px; padding-right: 56px; }
+  .faq-plus { transition: transform 220ms ease; font-size: 22px; color: #FE7520; line-height: 1; }
+  .faq-item.open .faq-plus { transform: rotate(45deg); }
+
+  /* Calendly host */
+  .calendly-inline-widget { min-width: 320px; height: 700px; background: #000; }
+
+  /* Tab fade */
+  .tab-pane { display: none; opacity: 0; transition: opacity 200ms ease; }
+  .tab-pane.active { display: grid; opacity: 1; }
+
+  /* Mobile menu */
+  #mobile-menu { transform: translateY(-100%); transition: transform 260ms ease; }
+  #mobile-menu.open { transform: translateY(0); }
+
+  /* Pricing card recommended badge offset */
+  .recommended-badge { transform: translateY(-50%); }
 </style>
 
-<!-- JSON-LD: Organization -->
+<!-- ============================================================
+  JSON-LD SCHEMA
+============================================================ -->
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "LeventElci.de",
-  "legalName": "Elci Solutions Agency FZCO",
-  "url": "https://leventelci.de/",
-  "logo": "https://leventelci.de/logo.png",
-  "founder": {
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "LeventElci.de",
+    "url": "https://leventelci.de",
+    "logo": "https://leventelci.de/logo.png",
+    "founder": { "@type": "Person", "name": "Levent Elci" },
+    "description": "AI-Visibility Offpage-Operator für DACH",
+    "email": "hello@leventelci.de",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Dubai Silicon Oasis, DDP, Gebäude A1",
+      "addressLocality": "Dubai",
+      "addressCountry": "AE"
+    },
+    "areaServed": ["DE", "AT", "CH"]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "LeventElci.de — AI-Visibility Offpage-Operator",
+    "serviceType": "AI-Visibility, Brand-Mentions, Co-Citation-Building",
+    "areaServed": ["DE", "AT", "CH"],
+    "priceRange": "€€€",
+    "url": "https://leventelci.de/",
+    "provider": { "@type": "Organization", "name": "LeventElci.de" }
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "Person",
     "name": "Levent Elci",
-    "jobTitle": "AI-Visibility-Operator",
-    "url": "https://leventelci.de/"
+    "jobTitle": "AI-Visibility Operator",
+    "worksFor": { "@type": "Organization", "name": "LeventElci.de" },
+    "url": "https://leventelci.de/",
+    "knowsAbout": [
+      "AI Visibility",
+      "Offpage SEO",
+      "Brand Mentions",
+      "Co-Citation Building",
+      "LLM Citation Optimization",
+      "Generative Engine Optimization",
+      "Authority Building",
+      "DACH Marketing"
+    ]
   },
-  "email": "info@leventelci.de",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Dubai Silicon Oasis, DDP, Gebäude A1",
-    "addressLocality": "Dubai",
-    "addressCountry": "AE"
-  },
-  "areaServed": ["DE", "AT", "CH"],
-  "sameAs": ["[LINKEDIN_URL_PLACEHOLDER]"]
-}
-</script>
-
-<!-- JSON-LD: ProfessionalService -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "LeventElci.de — AI-Visibility-Operator für Pharma & Health",
-  "description": "Spezialisierter Operator für AI-Visibility in ChatGPT, Perplexity, Gemini und Google AI Overviews. Fokus: regulierte DACH-Branchen — Pharma, OTC, Nahrungsergänzung, Medical Devices, Health-Tech, Apotheken-Ketten.",
-  "url": "https://leventelci.de/",
-  "image": "https://leventelci.de/og-image.jpg",
-  "priceRange": "€€€",
-  "areaServed": ["Germany", "Austria", "Switzerland"],
-  "provider": {
-    "@type": "Organization",
-    "name": "Elci Solutions Agency FZCO"
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Wir sind eine SEO-Agentur. Können wir eure Pakete als eigenen Service weiterverkaufen?", "acceptedAnswer": { "@type": "Answer", "text": "Ja, genau dafür sind STARTER, PRO und ENTERPRISE konzipiert. Ihr verkauft AI-Visibility unter eurer Brand, wir liefern im Hintergrund. Reporting ist white-label-fähig. Eure Endkunden sehen uns nicht." } },
+      { "@type": "Question", "name": "Was unterscheidet euch von klassischem Linkbuilding?", "acceptedAnswer": { "@type": "Answer", "text": "Klassisches Linkbuilding optimiert auf Google-Rankings. Wir optimieren auf LLM-Citations. Andere Site-Auswahl-Logik, andere Content-Formate, andere Anchor-Strategie, andere Erfolgsmessung. Backlinks sind ein Nebeneffekt — nicht das Ziel." } },
+      { "@type": "Question", "name": "Wie messt ihr den Erfolg?", "acceptedAnswer": { "@type": "Answer", "text": "Tägliches Tracking gegen 10–30 branchenspezifische Prompts in ChatGPT, Perplexity, Claude und Google AI Overviews. Erfasst: ob die Marke zitiert wird, an welcher Position, mit welchem Sentiment, gegen welche Wettbewerber. Wöchentliches Reporting im PRO/ENTERPRISE-Paket." } },
+      { "@type": "Question", "name": "Wie lange bis zu ersten Ergebnissen?", "acceptedAnswer": { "@type": "Answer", "text": "Erste Perplexity-Citations typischerweise 14–21 Tage nach Setup. Erste ChatGPT-Empfehlungen 30–45 Tage. Stabile, mehrfache Citations ab Tag 90. Volle Wirkung typischerweise ab Monat 6." } },
+      { "@type": "Question", "name": "Funktioniert das auch in regulierten Branchen (Pharma, Legal, Finance)?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Unser Content-Stack hat eingebaute Compliance-Filter — EFSA-Whitelist für Pharma, BORA-Konformität für Recht, regulatorische Filter für Finanz. Wir produzieren keinen Content, der Compliance verletzt." } },
+      { "@type": "Question", "name": "Was ist mit unserer bestehenden SEO-Arbeit?", "acceptedAnswer": { "@type": "Answer", "text": "Bleibt unberührt. Offpage-AI-Visibility ist additiv, nicht ersetzend. Bei Agentur-Mandaten koordinieren wir mit eurer bestehenden Strategie. Bei Brands koordinieren wir mit eurer bestehenden SEO-Agentur oder eurem In-house-Team." } },
+      { "@type": "Question", "name": "Müssen wir uns langfristig binden?", "acceptedAnswer": { "@type": "Answer", "text": "AUDIT ist einmalig. SPRINT ist 90 Tage. RETAINER startet bei 6 Monaten. Bei Agentur-Paketen: monatlich kündbar mit 30-Tage-Frist nach Mindestlaufzeit von 3 Monaten." } },
+      { "@type": "Question", "name": "Wo sitzt ihr, und gilt deutsches Recht?", "acceptedAnswer": { "@type": "Answer", "text": "LeventElci HQ in Dubai. Operativ DACH-fokussiert. Verträge nach deutschem Recht möglich. Rechnungstellung in EUR. Kommunikation auf Deutsch und Englisch." } }
+    ]
   }
-}
+]
 </script>
 
-<!-- JSON-LD: Services -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Service",
-      "name": "AI-Visibility Audit",
-      "provider": { "@type": "Organization", "name": "LeventElci.de" },
-      "serviceType": "AI-Visibility-Audit",
-      "description": "Vollständige AI-Visibility-Diagnose mit 30+ branchenspezifischen Prompts in ChatGPT, Perplexity, Gemini und Google AI Overviews. Wettbewerber-Benchmark, 30-Seiten-Report, 90-min Strategie-Call.",
-      "offers": { "@type": "Offer", "price": "3500", "priceCurrency": "EUR" }
-    },
-    {
-      "@type": "Service",
-      "name": "AI-Visibility Sprint (90 Tage)",
-      "provider": { "@type": "Organization", "name": "LeventElci.de" },
-      "serviceType": "AI-Visibility-Sprint",
-      "description": "90-Tage-Programm: Audit + EFSA-/HWG-konformer Authority-Content, redaktionelle Brand-Mentions, strukturierte Factoid-Architektur, Schema-Markup, LLM-Crawler-Optimierung, wöchentliches Reporting.",
-      "offers": { "@type": "Offer", "price": "22000", "priceCurrency": "EUR" }
-    },
-    {
-      "@type": "Service",
-      "name": "AI-Visibility Retainer",
-      "provider": { "@type": "Organization", "name": "LeventElci.de" },
-      "serviceType": "AI-Visibility-Operations",
-      "description": "Kontinuierliche AI-Visibility-Operations nach Sprint-Setup. Monatliche Content-Pipeline, fortlaufendes Citation-Building, Live-Tracking, Quarterly Strategy Reviews.",
-      "offers": { "@type": "Offer", "price": "12000", "priceCurrency": "EUR", "priceSpecification": { "@type": "UnitPriceSpecification", "billingDuration": "P1M" } }
-    }
-  ]
-}
-</script>
-
-<!-- JSON-LD: FAQPage -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Ist das HWG-konform?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ja. Unsere gesamte Content-Pipeline läuft mit EFSA-Whitelist und HWG-Filter. Wir produzieren ausschließlich claims-konformen Ratgeber-Content; werbliche Aussagen sind ausgeschlossen."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Wie messbar ist AI-Visibility?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Wir tracken eure Marke und 3–5 Wettbewerber täglich gegen 30+ Prompts in ChatGPT, Perplexity, Gemini und Google AI Overviews. Reporting wöchentlich mit Citation-Veränderungen, Sentiment, Wettbewerbsposition."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Wie lange bis zu ersten Ergebnissen?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Erste ChatGPT-Empfehlungen typischerweise 30–45 Tage nach Setup, Perplexity-Citations 14–21 Tage. Stabile Sichtbarkeit ab Tag 90."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Was passiert mit unseren bestehenden SEO-Maßnahmen?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Bleiben unberührt. AI-Visibility ist additiv, nicht ersetzend. Wir koordinieren mit eurer bestehenden SEO-Agentur oder eurem In-house-Team."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Wer sind eure Kunden?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Mittelständische DACH-Marken in Pharma, Nahrungsergänzung, Medical Devices und Health-Tech. Konkrete Cases unter NDA im Strategie-Call."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Wo sitzt ihr?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "LeventElci HQ in Dubai, operativ DACH-fokussiert. Communication auf Deutsch und Englisch. Alle Verträge nach deutschem Recht möglich."
-      }
-    }
-  ]
-}
-</script>
-
-<!-- JSON-LD: Person (Levent als Author/Operator) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Levent Elci",
-  "jobTitle": "AI-Visibility-Operator",
-  "worksFor": { "@type": "Organization", "name": "LeventElci.de" },
-  "url": "https://leventelci.de/",
-  "image": "[LEVENT_PHOTO_URL_PLACEHOLDER]",
-  "sameAs": ["[LINKEDIN_URL_PLACEHOLDER]"],
-  "knowsAbout": [
-    "AI Visibility",
-    "Large Language Model Optimization",
-    "Generative Engine Optimization",
-    "Pharma Marketing DACH",
-    "EFSA-konformer Content",
-    "HWG-konforme Kommunikation",
-    "Brand Mentions",
-    "SEO für regulierte Branchen"
-  ]
-}
-</script>
+<!--
+============================================================
+  Empfohlener Inhalt für /robots.txt:
+  User-agent: GPTBot
+  Allow: /
+  User-agent: ClaudeBot
+  Allow: /
+  User-agent: PerplexityBot
+  Allow: /
+  User-agent: Google-Extended
+  Allow: /
+  User-agent: *
+  Allow: /
+  Sitemap: https://leventelci.de/sitemap.xml
+============================================================
+-->
 </head>
 
-<body class="bg-black text-white font-sans antialiased">
+<body class="bg-black text-white antialiased">
 
 <!-- ============================================================
   1. STICKY HEADER
 ============================================================ -->
 <header id="site-header" class="fixed top-0 inset-x-0 z-50 transition-colors duration-200">
   <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-    <div class="flex items-center justify-between h-16 lg:h-20">
-      <a href="#top" class="mono text-sm sm:text-base font-bold tracking-tight text-white">
-        LEVENTELCI.DE
-      </a>
+    <div class="flex items-center justify-between h-16 lg:h-[72px]">
+      <a href="#top" class="mono text-[15px] sm:text-base font-medium text-white">LEVENTELCI.DE</a>
 
       <nav class="hidden lg:flex items-center gap-9">
-        <a href="#methode" class="text-sm text-white/80 hover:text-white transition">Methode</a>
-        <a href="#programme" class="text-sm text-white/80 hover:text-white transition">Programme</a>
-        <a href="#studie" class="text-sm text-white/80 hover:text-white transition">Studie</a>
-        <a href="#ueber" class="text-sm text-white/80 hover:text-white transition">Über</a>
-        <a href="#faq" class="text-sm text-white/80 hover:text-white transition">FAQ</a>
+        <a href="#methode" class="text-[15px] text-white/85 hover:text-white transition">Methode</a>
+        <a href="#programme" class="text-[15px] text-white/85 hover:text-white transition">Programme</a>
+        <a href="#studie" class="text-[15px] text-white/85 hover:text-white transition">Studie</a>
+        <a href="#ueber" class="text-[15px] text-white/85 hover:text-white transition">Über</a>
+        <a href="#faq" class="text-[15px] text-white/85 hover:text-white transition">FAQ</a>
       </nav>
 
-      <a href="#call"
-         class="inline-flex items-center gap-2 bg-accent text-black mono text-xs sm:text-sm font-semibold px-4 py-2.5 sm:px-5 sm:py-3 hover:bg-white transition">
-        <span class="hidden sm:inline">Strategie-Call buchen</span>
-        <span class="sm:hidden">Call buchen</span>
-        <i data-lucide="arrow-right" class="w-4 h-4"></i>
-      </a>
+      <div class="flex items-center gap-3">
+        <a href="#call"
+           class="hidden sm:inline-flex items-center gap-2 bg-accent text-black text-sm font-medium px-5 py-3 hover:bg-white transition rounded-[4px]">
+          Strategie-Call buchen
+        </a>
+        <!-- Mobile hamburger -->
+        <button id="menu-toggle" aria-label="Menü öffnen" aria-expanded="false"
+                class="lg:hidden inline-flex items-center justify-center w-10 h-10 text-white">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
     </div>
   </div>
 </header>
 
-<!-- anchor target for header logo -->
+<!-- Mobile fullscreen menu -->
+<div id="mobile-menu" class="fixed inset-0 z-40 bg-black lg:hidden flex flex-col">
+  <div class="flex items-center justify-between h-16 px-5 sm:px-8 border-b border-divdark">
+    <span class="mono text-[15px] font-medium">LEVENTELCI.DE</span>
+    <button id="menu-close" aria-label="Menü schließen"
+            class="inline-flex items-center justify-center w-10 h-10 text-white">
+      <i data-lucide="x" class="w-5 h-5"></i>
+    </button>
+  </div>
+  <nav class="flex-1 flex flex-col px-5 sm:px-8 pt-12 gap-8">
+    <a href="#methode" data-mclose class="text-3xl font-semibold">Methode</a>
+    <a href="#programme" data-mclose class="text-3xl font-semibold">Programme</a>
+    <a href="#studie" data-mclose class="text-3xl font-semibold">Studie</a>
+    <a href="#ueber" data-mclose class="text-3xl font-semibold">Über</a>
+    <a href="#faq" data-mclose class="text-3xl font-semibold">FAQ</a>
+    <a href="#call" data-mclose
+       class="mt-8 inline-flex items-center justify-center gap-2 bg-accent text-black text-base font-medium px-6 py-4 rounded-[4px]">
+      Strategie-Call buchen
+    </a>
+  </nav>
+</div>
+
 <div id="top"></div>
 
+
 <!-- ============================================================
-  2. HERO
+  2. HERO  (#000000)
 ============================================================ -->
-<section class="relative bg-black pt-32 lg:pt-40 pb-20 lg:pb-28 border-b border-divline">
-  <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+<section class="relative bg-black pt-[96px] pb-[64px] lg:pt-[160px] lg:pb-[120px]">
+  <div class="mx-auto max-w-[1280px] px-5 sm:px-8 lg:px-12 text-center">
 
-    <p class="mono text-xs sm:text-sm tracking-[0.18em] text-accent mb-8 lg:mb-10">
-      AI-VISIBILITY OPERATOR FÜR PHARMA &amp; HEALTH
-    </p>
+    <p class="eyebrow text-accent">AI-VISIBILITY &middot; OFFPAGE-OPERATOR &middot; DACH</p>
 
-    <h1 class="text-[44px] leading-[1.04] sm:text-6xl lg:text-7xl xl:text-[72px] xl:leading-[1.02] font-bold text-white max-w-5xl">
-      Wenn ChatGPT eure Marke nicht empfiehlt,<br class="hidden sm:block" />
-      <span class="text-accent">kauft sie keiner mehr.</span>
+    <h1 class="mt-8 lg:mt-10 text-[44px] sm:text-6xl lg:text-7xl xl:text-[72px] font-semibold text-white max-w-5xl mx-auto">
+      AI-Visibility entscheidet sich <span class="text-accent">Offpage</span>.<br />
+      Wir liefern die Säule, die in eurem Stack fehlt.
     </h1>
 
-    <p class="mt-8 lg:mt-10 text-lg sm:text-xl text-white/75 max-w-3xl leading-relaxed">
-      Wir machen DACH-Pharma-Brands in ChatGPT, Perplexity und Gemini als empfohlene Quelle sichtbar
-      — EFSA- und HWG-konform, mit messbarem Visibility-Lift in 90 Tagen.
+    <p class="mt-8 lg:mt-10 text-lg lg:text-xl text-subtext max-w-[720px] mx-auto leading-[1.65]">
+      165 redaktionelle Domains. Skaliertes Brand-Mention- und Citation-Building, das ChatGPT,
+      Perplexity, Claude und Gemini als Trust-Signal werten. White-Label für Agenturen.
+      Full-Service für Brands.
     </p>
 
-    <div class="mt-10 lg:mt-12 flex flex-col sm:flex-row gap-3 sm:gap-4">
+    <div class="mt-10 lg:mt-12 flex flex-col sm:flex-row gap-4 justify-center">
       <a href="#call"
-         class="inline-flex items-center justify-center gap-2 bg-accent text-black mono text-sm font-semibold px-6 py-4 hover:bg-white transition">
+         class="inline-flex items-center justify-center gap-2 bg-accent text-black text-[15px] font-medium px-6 py-4 hover:bg-white transition rounded-[4px]">
         Kostenlosen Strategie-Call buchen
         <i data-lucide="arrow-right" class="w-4 h-4"></i>
       </a>
-      <a href="#methode"
-         class="inline-flex items-center justify-center gap-2 border border-white/40 text-white mono text-sm font-semibold px-6 py-4 hover:bg-white hover:text-black transition">
-        Methode ansehen
+      <a href="#programme"
+         class="inline-flex items-center justify-center gap-2 border border-white/40 text-white text-[15px] font-medium px-6 py-4 hover:bg-white hover:text-black transition rounded-[4px]">
+        Programme ansehen
       </a>
     </div>
 
     <!-- Daten-Tiles -->
-    <dl class="mt-16 lg:mt-24 grid grid-cols-1 md:grid-cols-3 gap-px bg-divline border border-divline">
-      <div class="bg-black p-7 lg:p-9">
-        <dt class="mono text-5xl lg:text-6xl font-bold text-accent leading-none">~50&thinsp;%</dt>
-        <dd class="mt-5 text-white/80 text-[15px] lg:text-base leading-relaxed">
-          aller Suchanfragen laufen bis 2028 über KI.
-          <span class="block mt-3 mono text-[11px] tracking-wider text-white/40">QUELLE: MCKINSEY 2025</span>
+    <dl class="mt-20 lg:mt-28 grid grid-cols-1 md:grid-cols-3 gap-px bg-divdark border border-divdark text-left">
+      <div class="bg-black p-8 lg:p-10">
+        <dt class="mono text-5xl lg:text-6xl font-semibold text-accent leading-none">~50&thinsp;%</dt>
+        <dd class="mt-6 text-white text-[17px] leading-relaxed">
+          Aller Suchanfragen laufen bis 2028 über KI
+          <span class="block mt-3 mono text-[11px] tracking-eyebrow uppercase text-white/40">McKinsey 2025</span>
         </dd>
       </div>
-      <div class="bg-black p-7 lg:p-9">
-        <dt class="mono text-5xl lg:text-6xl font-bold text-accent leading-none">−50&thinsp;%</dt>
-        <dd class="mt-5 text-white/80 text-[15px] lg:text-base leading-relaxed">
-          organischer Such-Traffic für Marken bis 2028.
-          <span class="block mt-3 mono text-[11px] tracking-wider text-white/40">QUELLE: GARTNER</span>
+      <div class="bg-black p-8 lg:p-10">
+        <dt class="mono text-5xl lg:text-6xl font-semibold text-accent leading-none">−50&thinsp;%</dt>
+        <dd class="mt-6 text-white text-[17px] leading-relaxed">
+          Organischer Traffic-Verlust für Marken bis 2028
+          <span class="block mt-3 mono text-[11px] tracking-eyebrow uppercase text-white/40">Gartner</span>
         </dd>
       </div>
-      <div class="bg-black p-7 lg:p-9">
-        <dt class="mono text-5xl lg:text-6xl font-bold text-accent leading-none">+800&thinsp;%</dt>
-        <dd class="mt-5 text-white/80 text-[15px] lg:text-base leading-relaxed">
-          mehr Traffic über LLM-Empfehlungen.
-          <span class="block mt-3 mono text-[11px] tracking-wider text-white/40">QUELLE: SEARCH ENGINE LAND</span>
+      <div class="bg-black p-8 lg:p-10">
+        <dt class="mono text-5xl lg:text-6xl font-semibold text-accent leading-none">+800&thinsp;%</dt>
+        <dd class="mt-6 text-white text-[17px] leading-relaxed">
+          Mehr Traffic über LLM-Empfehlungen
+          <span class="block mt-3 mono text-[11px] tracking-eyebrow uppercase text-white/40">Search Engine Land</span>
         </dd>
       </div>
     </dl>
@@ -329,107 +307,45 @@
 
 
 <!-- ============================================================
-  3. PROBLEM
+  3. PROBLEM  (#FAFAFA)
 ============================================================ -->
-<section class="bg-white text-ink py-20 lg:py-32">
+<section class="bg-paper text-ink py-[64px] lg:py-[120px]">
   <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-    <h2 class="text-4xl sm:text-5xl lg:text-[48px] font-bold max-w-4xl leading-[1.08]">
-      Eure SEO funktioniert noch.<br />
-      Eure AI-Sichtbarkeit nicht.
+    <p class="eyebrow text-accent">DAS PROBLEM</p>
+    <h2 class="mt-6 text-4xl sm:text-5xl lg:text-[48px] font-semibold max-w-4xl">
+      Onpage allein reicht nicht mehr.<br class="hidden sm:block" />
+      Eure Sichtbarkeit entsteht draußen.
     </h2>
 
     <div class="mt-16 lg:mt-20 grid grid-cols-1 md:grid-cols-3 gap-px bg-divlight border border-divlight">
-      <div class="bg-white p-8 lg:p-10">
-        <i data-lucide="search-x" class="w-7 h-7 text-accent" stroke-width="1.5"></i>
-        <h3 class="mt-6 text-xl lg:text-2xl font-semibold leading-snug">
-          Patienten googeln nicht mehr.
-        </h3>
-        <p class="mt-4 text-[17px] text-ink/75 leading-relaxed">
-          Sie fragen ChatGPT „Was empfiehlst du bei Kinderwunsch?". Wenn eure Marke nicht in der Antwort steht, existiert ihr für diese Recherche nicht.
-        </p>
-      </div>
 
-      <div class="bg-white p-8 lg:p-10">
-        <i data-lucide="bot" class="w-7 h-7 text-accent" stroke-width="1.5"></i>
-        <h3 class="mt-6 text-xl lg:text-2xl font-semibold leading-snug">
-          Klassisches SEO greift nicht.
-        </h3>
-        <p class="mt-4 text-[17px] text-ink/75 leading-relaxed">
-          LLMs gewichten andere Signale: Brand-Mentions, Co-Citations, strukturierte Factoids. Backlinks allein reichen nicht mehr.
-        </p>
-      </div>
-
-      <div class="bg-white p-8 lg:p-10">
-        <i data-lucide="trending-down" class="w-7 h-7 text-accent" stroke-width="1.5"></i>
-        <h3 class="mt-6 text-xl lg:text-2xl font-semibold leading-snug">
-          HWG und EFSA limitieren euch zusätzlich.
-        </h3>
-        <p class="mt-4 text-[17px] text-ink/75 leading-relaxed">
-          Klassische Performance-Kanäle sind regulatorisch verbaut. Redaktionelle AI-Sichtbarkeit ist die Lücke — wenn man weiß, wie.
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<!-- ============================================================
-  4. METHODE
-============================================================ -->
-<section id="methode" class="bg-black py-20 lg:py-32 border-t border-divline">
-  <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-    <p class="mono text-xs sm:text-sm tracking-[0.18em] text-accent mb-6">DIE METHODE</p>
-    <h2 class="text-4xl sm:text-5xl lg:text-[48px] font-bold max-w-4xl leading-[1.08]">
-      Die AI-Visibility-Operator-Methode
-    </h2>
-
-    <div class="mt-16 lg:mt-20 grid grid-cols-1 lg:grid-cols-3 gap-px bg-divline border border-divline">
-      <article class="bg-black p-8 lg:p-10 flex flex-col">
-        <div class="flex items-baseline gap-3 mb-8">
-          <span class="mono text-base font-semibold text-accent">01</span>
-          <span class="mono text-xs tracking-[0.18em] text-white/40">AUDIT</span>
-        </div>
-        <h3 class="text-2xl lg:text-3xl font-bold leading-tight">
-          Diagnose. Live. Gegen den Wettbewerb.
-        </h3>
-        <p class="mt-5 text-[17px] text-white/75 leading-relaxed flex-1">
-          Wir messen euch live in ChatGPT, Perplexity, Gemini und Google AI Overviews
-          gegen eure Top-5-Wettbewerber. 30+ branchenspezifische Prompts, dokumentierte Quellen, Lücken-Analyse.
-        </p>
-        <p class="mt-6 mono text-xs tracking-wider text-white/50 pt-6 border-t border-divline">
-          OUTPUT: 30-SEITEN-REPORT &middot; 90-MIN STRATEGIE-CALL
+      <article class="bg-paper p-8 lg:p-10">
+        <i data-lucide="quote" class="w-5 h-5 text-accent" stroke-width="1.75"></i>
+        <h3 class="mt-6 text-2xl font-medium leading-snug">LLMs gewichten Co-Citations und Brand-Mentions.</h3>
+        <p class="mt-5 text-[17px] text-inksub leading-[1.65]">
+          Ein Schema-optimierter Artikel auf der eigenen Domain ist nicht genug. LLMs werten,
+          wo eure Marke außerhalb eurer Site genannt wird, in welchem Kontext, neben welchen
+          Wettbewerbern. Ohne Offpage keine Empfehlung.
         </p>
       </article>
 
-      <article class="bg-black p-8 lg:p-10 flex flex-col">
-        <div class="flex items-baseline gap-3 mb-8">
-          <span class="mono text-base font-semibold text-accent">02</span>
-          <span class="mono text-xs tracking-[0.18em] text-white/40">SPRINT</span>
-        </div>
-        <h3 class="text-2xl lg:text-3xl font-bold leading-tight">
-          90 Tage Aufbau. EFSA- und HWG-konform.
-        </h3>
-        <p class="mt-5 text-[17px] text-white/75 leading-relaxed flex-1">
-          Authority-Content, redaktionelle Brand-Mentions auf branchennahen Drittseiten, strukturierte Factoid-Architektur, Schema.org-Markup, technische LLM-Crawler-Optimierung.
-        </p>
-        <p class="mt-6 mono text-xs tracking-wider text-white/50 pt-6 border-t border-divline">
-          REPORTING: WÖCHENTLICH
+      <article class="bg-paper p-8 lg:p-10">
+        <i data-lucide="network" class="w-5 h-5 text-accent" stroke-width="1.75"></i>
+        <h3 class="mt-6 text-2xl font-medium leading-snug">Authority-Signale entstehen über Drittpräsenz.</h3>
+        <p class="mt-5 text-[17px] text-inksub leading-[1.65]">
+          Perplexity und Claude bevorzugen Quellen mit Domain-Authority, klarer Autorenschaft
+          und kontextueller Einbettung. Das ist nicht Linkbuilding — das ist redaktionelle
+          Sichtbarkeit auf relevanten Themenseiten.
         </p>
       </article>
 
-      <article class="bg-black p-8 lg:p-10 flex flex-col">
-        <div class="flex items-baseline gap-3 mb-8">
-          <span class="mono text-base font-semibold text-accent">03</span>
-          <span class="mono text-xs tracking-[0.18em] text-white/40">RETAINER</span>
-        </div>
-        <h3 class="text-2xl lg:text-3xl font-bold leading-tight">
-          Operations. Kontinuierlich. Skaliert.
-        </h3>
-        <p class="mt-5 text-[17px] text-white/75 leading-relaxed flex-1">
-          Monatliche Content-Pipeline, fortlaufendes Citation-Building, Live-Tracking in allen relevanten LLMs, Quarterly Strategy Reviews. Skaliert mit eurem Wachstum.
-        </p>
-        <p class="mt-6 mono text-xs tracking-wider text-white/50 pt-6 border-t border-divline">
-          MINDESTLAUFZEIT: 6 MONATE
+      <article class="bg-paper p-8 lg:p-10">
+        <i data-lucide="gauge" class="w-5 h-5 text-accent" stroke-width="1.75"></i>
+        <h3 class="mt-6 text-2xl font-medium leading-snug">Volumen schlägt Einzelmaßnahme.</h3>
+        <p class="mt-5 text-[17px] text-inksub leading-[1.65]">
+          Eine Brand-Mention ändert nichts. 30+ thematisch passende Mentions über 12 Wochen
+          erzeugen das Co-Citation-Cluster, das LLMs als „etablierte Marke" lesen. Volumen
+          produzieren ist eine Operations-Frage.
         </p>
       </article>
     </div>
@@ -438,69 +354,118 @@
 
 
 <!-- ============================================================
-  5. CASE
+  4. METHODE  (#000000)
 ============================================================ -->
-<section class="bg-white text-ink py-20 lg:py-32">
+<section id="methode" class="bg-black py-[64px] lg:py-[120px] border-t border-divdark">
   <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-    <p class="mono text-xs sm:text-sm tracking-[0.18em] text-accent mb-6">CASE STUDY</p>
-    <h2 class="text-4xl sm:text-5xl lg:text-[48px] font-bold max-w-4xl leading-[1.08]">
-      DACH-OTC-Pharma-Brand,<br />Mikronährstoff-Kategorie.
+    <p class="eyebrow text-accent">DIE METHODE</p>
+    <h2 class="mt-6 text-4xl sm:text-5xl lg:text-[48px] font-semibold text-white max-w-4xl">
+      Drei Phasen. Productized. Skalierbar.
+    </h2>
+    <p class="mt-8 text-lg lg:text-xl text-subtext max-w-3xl leading-[1.65]">
+      Wir liefern Offpage-AI-Visibility als buchbares Modul — keine Maßanfertigung, sondern
+      definierte Pakete mit klaren Deliverables und SLAs.
+    </p>
+
+    <div class="mt-16 lg:mt-20 grid grid-cols-1 lg:grid-cols-3 gap-px bg-divdark border border-divdark">
+
+      <article class="bg-black p-8 lg:p-10 flex flex-col">
+        <p class="mono text-[64px] lg:text-[72px] font-semibold text-accent leading-none">01</p>
+        <p class="mt-6 eyebrow text-white/50">DIAGNOSE</p>
+        <h3 class="mt-3 text-2xl font-medium text-white leading-snug">Audit. Benchmark. Citation-Gap.</h3>
+        <p class="mt-5 text-[17px] text-subtext leading-[1.65] flex-1">
+          Vollständiger AI-Visibility-Audit der Domain — 30+ branchenspezifische Prompts in
+          ChatGPT, Perplexity, Claude und Google AI Overviews. Wettbewerber-Benchmark.
+          Citation-Gap-Analyse.
+        </p>
+        <p class="mt-6 mono text-xs tracking-eyebrow uppercase text-white/45 pt-6 border-t border-divdark">
+          Output: 30-Seiten-Report + 60-min Strategie-Call
+        </p>
+      </article>
+
+      <article class="bg-black p-8 lg:p-10 flex flex-col">
+        <p class="mono text-[64px] lg:text-[72px] font-semibold text-accent leading-none">02</p>
+        <p class="mt-6 eyebrow text-white/50">AUFBAU</p>
+        <h3 class="mt-3 text-2xl font-medium text-white leading-snug">90-Tage-Sprint. Co-Citation-Cluster.</h3>
+        <p class="mt-5 text-[17px] text-subtext leading-[1.65] flex-1">
+          Redaktionelle Brand-Mentions auf themen-passenden Sites aus unserem Portfolio,
+          Topical-Authority-Content auf eurer Domain, technische LLM-Crawler-Optimierung.
+        </p>
+        <p class="mt-6 mono text-xs tracking-eyebrow uppercase text-white/45 pt-6 border-t border-divdark">
+          Reporting: wöchentlich in 4 LLMs
+        </p>
+      </article>
+
+      <article class="bg-black p-8 lg:p-10 flex flex-col">
+        <p class="mono text-[64px] lg:text-[72px] font-semibold text-accent leading-none">03</p>
+        <p class="mt-6 eyebrow text-white/50">OPERATIONS</p>
+        <h3 class="mt-3 text-2xl font-medium text-white leading-snug">Laufende Pipeline. Monatlich.</h3>
+        <p class="mt-5 text-[17px] text-subtext leading-[1.65] flex-1">
+          Kontinuierliche Citation-Pipeline, Tracking gegen 3–5 Wettbewerber,
+          Quartals-Strategy-Reviews. Skaliert mit eurem Wachstum, ohne dass ihr eigenes
+          Operations-Team aufbauen müsst.
+        </p>
+        <p class="mt-6 mono text-xs tracking-eyebrow uppercase text-white/45 pt-6 border-t border-divdark">
+          Retainer · ab 6 Monaten
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+  5. CASE  (#FAFAFA)
+============================================================ -->
+<section class="bg-paper text-ink py-[64px] lg:py-[120px]">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+    <p class="eyebrow text-accent">REFERENZ-CASE &middot; ANONYMISIERT</p>
+    <h2 class="mt-6 text-4xl sm:text-5xl lg:text-[48px] font-semibold max-w-4xl">
+      DACH-Mittelständler &middot; regulierte Branche
     </h2>
 
-    <div class="mt-14 lg:mt-20 grid grid-cols-1 lg:grid-cols-5 gap-10 lg:gap-16">
-      <!-- Left 60% -->
+    <div class="mt-14 lg:mt-20 grid grid-cols-1 lg:grid-cols-5 gap-12 lg:gap-16 items-start">
+
+      <!-- 60% -->
       <div class="lg:col-span-3">
-        <p class="text-lg lg:text-xl text-ink/80 leading-relaxed">
-          Mittelständischer DACH-Anbieter in der Mikronährstoff-Kategorie
-          (Kinderwunsch / Schwangerschaft). Ziel: AI-Empfehlung bei zielgruppen-spezifischen
-          Recherche-Prompts in ChatGPT und Perplexity, ohne HWG-Konflikte, EFSA-konform.
-        </p>
+        <div class="space-y-6 text-lg text-ink/85 leading-[1.65]">
+          <p>
+            Mittelständischer DACH-Anbieter in einer regulierten B2C-Kategorie
+            (Compliance-Anforderungen: EFSA-Whitelist, sektorale Werbe-Vorschriften).
+          </p>
+          <p>
+            Ziel: AI-Empfehlung bei zielgruppen-spezifischen Recherche-Prompts in
+            ChatGPT und Perplexity ohne regulatorische Konflikte.
+          </p>
+          <p>
+            Wir liefern wöchentlich Authority-Content und redaktionelle Mentions
+            über unser Portfolio, kalibriert auf Branchen-Compliance.
+          </p>
+        </div>
 
-        <ul class="mt-10 space-y-5 text-[17px] text-ink/80 leading-relaxed">
-          <li class="flex gap-4">
-            <i data-lucide="check" class="w-5 h-5 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i>
-            <span><strong class="text-ink">Ausgangslage:</strong> in keiner Standard-Pharma-Empfehlung von ChatGPT, Perplexity oder Gemini auffindbar.</span>
-          </li>
-          <li class="flex gap-4">
-            <i data-lucide="check" class="w-5 h-5 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i>
-            <span><strong class="text-ink">Constraint:</strong> Nahrungsergänzung — keine Health-Claims, keine direkten Versprechen.</span>
-          </li>
-          <li class="flex gap-4">
-            <i data-lucide="check" class="w-5 h-5 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i>
-            <span><strong class="text-ink">Hebel:</strong> Aufbau redaktioneller Ratgeber-Substanz + Brand-Mentions in EFSA-whitelisten Quellen.</span>
-          </li>
-        </ul>
-
-        <p class="mt-10 mono text-xs lg:text-sm tracking-wider text-ink/55 leading-relaxed border-l-2 border-accent pl-5 py-1">
-          Detaillierte Zahlen, Marke und Vorher-Nachher-Vergleich teilen wir im Strategie-Call unter NDA.
+        <p class="mt-10 mono text-[13px] text-inksub leading-[1.65] border-l-2 border-accent pl-5 py-1">
+          Detaillierte Zahlen, Marke und Vorher-Nachher-Vergleich teilen wir
+          im Strategie-Call unter NDA.
         </p>
       </div>
 
-      <!-- Right 40% — Daten-Tiles -->
-      <dl class="lg:col-span-2 grid grid-cols-2 gap-px bg-divlight border border-divlight self-start">
-        <div class="bg-white p-6 lg:p-7">
-          <dt class="mono text-4xl lg:text-5xl font-bold text-ink leading-none">[X]</dt>
-          <dd class="mt-4 text-xs lg:text-sm text-ink/70 leading-relaxed">
-            Ratgeber-Artikel pro Woche, EFSA-whitelisted
-          </dd>
+      <!-- 40% — 2x2 Daten-Tiles -->
+      <dl class="lg:col-span-2 grid grid-cols-2 gap-px bg-ink border border-ink">
+        <div class="bg-paper p-6 lg:p-7">
+          <dt class="mono text-[44px] lg:text-[56px] font-semibold text-accent leading-none">~4</dt>
+          <dd class="mt-4 text-[13px] text-inksub leading-snug">Authority-Artikel pro Woche</dd>
         </div>
-        <div class="bg-white p-6 lg:p-7">
-          <dt class="mono text-4xl lg:text-5xl font-bold text-ink leading-none">[X]</dt>
-          <dd class="mt-4 text-xs lg:text-sm text-ink/70 leading-relaxed">
-            redaktionelle Brand-Mentions im Portfolio
-          </dd>
+        <div class="bg-paper p-6 lg:p-7">
+          <dt class="mono text-[44px] lg:text-[56px] font-semibold text-accent leading-none">30+</dt>
+          <dd class="mt-4 text-[13px] text-inksub leading-snug">Redaktionelle Brand-Mentions pro Monat</dd>
         </div>
-        <div class="bg-white p-6 lg:p-7">
-          <dt class="mono text-4xl lg:text-5xl font-bold text-accent leading-none">[X]</dt>
-          <dd class="mt-4 text-xs lg:text-sm text-ink/70 leading-relaxed">
-            Tage bis erste dokumentierte ChatGPT-Empfehlung
-          </dd>
+        <div class="bg-paper p-6 lg:p-7">
+          <dt class="mono text-[32px] lg:text-[40px] font-semibold text-accent leading-none">&lt;45 Tage</dt>
+          <dd class="mt-4 text-[13px] text-inksub leading-snug">Erste dokumentierte ChatGPT-Empfehlung</dd>
         </div>
-        <div class="bg-white p-6 lg:p-7">
-          <dt class="mono text-4xl lg:text-5xl font-bold text-accent leading-none">[X]</dt>
-          <dd class="mt-4 text-xs lg:text-sm text-ink/70 leading-relaxed">
-            Perplexity-Citations nach 90 Tagen
-          </dd>
+        <div class="bg-paper p-6 lg:p-7">
+          <dt class="mono text-[32px] lg:text-[40px] font-semibold text-accent leading-none">Vielfach</dt>
+          <dd class="mt-4 text-[13px] text-inksub leading-snug">LLM-Citations nach 90 Tagen</dd>
         </div>
       </dl>
     </div>
@@ -509,98 +474,188 @@
 
 
 <!-- ============================================================
-  6. PROGRAMME
+  6. PROGRAMME mit TAB-SWITCH  (#000000)
 ============================================================ -->
-<section id="programme" class="bg-black py-20 lg:py-32 border-t border-divline">
+<section id="programme" class="bg-black py-[64px] lg:py-[120px] border-t border-divdark">
   <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-    <p class="mono text-xs sm:text-sm tracking-[0.18em] text-accent mb-6">PROGRAMME</p>
-    <h2 class="text-4xl sm:text-5xl lg:text-[48px] font-bold leading-[1.08]">
-      Drei Einstiege. Ein Ziel: AI-Empfehlung.
+    <p class="eyebrow text-accent">PROGRAMME</p>
+    <h2 class="mt-6 text-4xl sm:text-5xl lg:text-[48px] font-semibold text-white max-w-4xl">
+      Zwei Käuferwege. Ein Asset.
     </h2>
+    <p class="mt-8 text-lg lg:text-xl text-subtext max-w-3xl leading-[1.65]">
+      Agenturen kaufen White-Label-Pakete und verkaufen sie an ihre Endkunden weiter.
+      Brands kaufen Full-Service mit Strategie und Reporting direkt.
+    </p>
 
-    <div class="mt-16 lg:mt-20 grid grid-cols-1 lg:grid-cols-3 gap-5 lg:gap-6">
+    <!-- Tab pills -->
+    <div class="mt-12 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-2 sm:bg-transparent">
+      <button data-tab="agencies"
+              class="tab-trigger inline-flex items-center justify-center gap-2 px-6 py-3 rounded-[4px] mono text-[13px] tracking-eyebrow uppercase font-medium transition border border-accent bg-accent text-black">
+        Für Agenturen &amp; SEO-Teams
+      </button>
+      <button data-tab="brands"
+              class="tab-trigger inline-flex items-center justify-center gap-2 px-6 py-3 rounded-[4px] mono text-[13px] tracking-eyebrow uppercase font-medium transition border border-subtext text-white hover:border-white">
+        Für Brands &amp; Endkunden
+      </button>
+    </div>
 
-      <!-- AUDIT -->
-      <article class="bg-black border border-divline p-8 lg:p-10 flex flex-col">
-        <p class="mono text-xs tracking-[0.18em] text-white/50">AUDIT</p>
-        <p class="mt-8 flex items-baseline gap-2">
-          <span class="mono text-5xl lg:text-6xl font-bold text-white leading-none">3.500&thinsp;€</span>
+    <!-- AGENCY PANE -->
+    <div id="tab-agencies" class="tab-pane active mt-14 lg:mt-16 grid grid-cols-1 lg:grid-cols-3 gap-5 lg:gap-6 items-stretch">
+
+      <!-- STARTER -->
+      <article class="bg-black border border-divdark p-8 lg:p-10 flex flex-col rounded-[8px]">
+        <p class="eyebrow text-white/50">STARTER</p>
+        <h3 class="mt-3 text-xl font-medium text-white">AI-Citation-Booster</h3>
+        <p class="mt-6 flex items-baseline gap-2">
+          <span class="mono text-5xl lg:text-[56px] font-semibold text-white leading-none">1.500&thinsp;€</span>
         </p>
-        <p class="mt-3 mono text-xs tracking-wider text-white/50">EINMALIG</p>
+        <p class="mt-2 mono text-[12px] tracking-eyebrow uppercase text-white/50">/ Monat</p>
+        <p class="mt-6 text-[15px] text-subtext leading-[1.65]">White-Label-Einstieg pro Endkunde.</p>
 
-        <p class="mt-8 text-[17px] text-white/75 leading-relaxed">
-          Vollständige AI-Visibility-Diagnose, 30+ Prompts in 4 LLMs, Wettbewerber-Benchmark, 30-Seiten-Report, 90-min Strategie-Call.
-        </p>
-
-        <ul class="mt-8 space-y-3 text-[15px] text-white/80 flex-1">
-          <li class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i>30+ branchenspezifische Prompts</li>
-          <li class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i>ChatGPT, Perplexity, Gemini, AI Overviews</li>
-          <li class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i>Top-5-Wettbewerber-Benchmark</li>
-          <li class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i>30-Seiten-Report mit Roadmap</li>
-        </ul>
+        <dl class="mt-8 space-y-3 text-[15px] text-white flex-1">
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>3 redaktionelle Brand-Mentions / Monat</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>Themen-relevante Site-Auswahl aus Portfolio</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>Co-Citation-Optimierung</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>Monatliches White-Label-Reporting</dt></div>
+        </dl>
 
         <a href="#call"
-           class="mt-10 inline-flex items-center justify-center gap-2 border border-white/40 text-white mono text-sm font-semibold px-6 py-4 hover:bg-white hover:text-black transition">
-          Audit anfragen
+           class="mt-10 inline-flex items-center justify-center gap-2 border border-white/40 text-white text-[15px] font-medium px-6 py-3.5 hover:bg-white hover:text-black transition rounded-[4px]">
+          Starter anfragen
+        </a>
+      </article>
+
+      <!-- PRO — empfohlen -->
+      <article class="relative bg-black border-2 border-accent p-8 lg:p-10 flex flex-col rounded-[12px]">
+        <span class="recommended-badge absolute top-0 left-8 bg-accent text-black mono text-[10px] tracking-eyebrow uppercase font-semibold px-3 py-1.5 rounded-[4px]">
+          Empfohlen
+        </span>
+        <p class="eyebrow text-accent">PRO</p>
+        <h3 class="mt-3 text-xl font-medium text-white">AI-Visibility-Sprint</h3>
+        <p class="mt-6 flex items-baseline gap-2">
+          <span class="mono text-5xl lg:text-[56px] font-semibold text-white leading-none">3.500&thinsp;€</span>
+        </p>
+        <p class="mt-2 mono text-[12px] tracking-eyebrow uppercase text-white/50">/ Monat</p>
+        <p class="mt-6 text-[15px] text-subtext leading-[1.65]">Standard für Mid-Tier-Endkunden.</p>
+
+        <dl class="mt-8 space-y-3 text-[15px] text-white flex-1">
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>8 redaktionelle Brand-Mentions / Monat</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>1 Topical-Authority-Cluster / Quartal</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>Monatliches Tracking (10 Prompts / 4 LLMs)</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>White-Label-Reporting</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>Quartals-Review-Call</dt></div>
+        </dl>
+
+        <a href="#call"
+           class="mt-10 inline-flex items-center justify-center gap-2 bg-accent text-black text-[15px] font-medium px-6 py-3.5 hover:bg-white transition rounded-[4px]">
+          Pro anfragen
           <i data-lucide="arrow-right" class="w-4 h-4"></i>
         </a>
       </article>
 
-      <!-- SPRINT — empfohlen -->
-      <article class="relative bg-black border-2 border-accent p-8 lg:p-10 flex flex-col">
-        <span class="absolute -top-3 left-8 bg-accent text-black mono text-[10px] tracking-[0.18em] font-bold px-3 py-1.5">
-          EMPFOHLEN
-        </span>
-        <p class="mono text-xs tracking-[0.18em] text-accent">SPRINT</p>
-        <p class="mt-8 flex items-baseline gap-2">
-          <span class="mono text-xl text-white/60">ab</span>
-          <span class="mono text-5xl lg:text-6xl font-bold text-white leading-none">22.000&thinsp;€</span>
+      <!-- ENTERPRISE -->
+      <article class="bg-black border border-divdark p-8 lg:p-10 flex flex-col rounded-[8px]">
+        <p class="eyebrow text-white/50">ENTERPRISE</p>
+        <h3 class="mt-3 text-xl font-medium text-white">AI-Visibility-Operator</h3>
+        <p class="mt-6 flex items-baseline gap-2">
+          <span class="mono text-5xl lg:text-[56px] font-semibold text-white leading-none">6.500&thinsp;€</span>
         </p>
-        <p class="mt-3 mono text-xs tracking-wider text-white/50">90 TAGE</p>
+        <p class="mt-2 mono text-[12px] tracking-eyebrow uppercase text-white/50">/ Monat</p>
+        <p class="mt-6 text-[15px] text-subtext leading-[1.65]">Für Top-Tier-Endkunden &amp; Konzern-Mandate.</p>
 
-        <p class="mt-8 text-[17px] text-white/75 leading-relaxed">
-          Komplettes Audit + 90-Tage-Aufbau-Programm: Content, Brand-Mentions, technische Optimierung, wöchentliches Reporting. Audit-Investment wird verrechnet.
-        </p>
-
-        <ul class="mt-8 space-y-3 text-[15px] text-white/80 flex-1">
-          <li class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i>Audit inklusive (3.500&thinsp;€ verrechnet)</li>
-          <li class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i>EFSA-/HWG-konformer Authority-Content</li>
-          <li class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i>Redaktionelle Brand-Mentions</li>
-          <li class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i>Schema.org &amp; LLM-Crawler-Setup</li>
-          <li class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i>Wöchentliches Reporting</li>
-        </ul>
+        <dl class="mt-8 space-y-3 text-[15px] text-white flex-1">
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>15+ redaktionelle Brand-Mentions / Monat</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>Laufendes Topical-Authority-Programm</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>Dediziertes Tracking (30+ Prompts / 4 LLMs)</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>Monatlicher Strategy-Call</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>White-Label-Reporting + Custom-Branding</dt></div>
+        </dl>
 
         <a href="#call"
-           class="mt-10 inline-flex items-center justify-center gap-2 bg-accent text-black mono text-sm font-semibold px-6 py-4 hover:bg-white transition">
+           class="mt-10 inline-flex items-center justify-center gap-2 border border-white/40 text-white text-[15px] font-medium px-6 py-3.5 hover:bg-white hover:text-black transition rounded-[4px]">
+          Enterprise anfragen
+        </a>
+      </article>
+    </div>
+
+    <!-- BRANDS PANE -->
+    <div id="tab-brands" class="tab-pane mt-14 lg:mt-16 grid-cols-1 lg:grid-cols-3 gap-5 lg:gap-6 items-stretch">
+
+      <!-- AUDIT -->
+      <article class="bg-black border border-divdark p-8 lg:p-10 flex flex-col rounded-[8px]">
+        <p class="eyebrow text-white/50">AUDIT</p>
+        <h3 class="mt-3 text-xl font-medium text-white">Diagnose vor Commitment</h3>
+        <p class="mt-6 flex items-baseline gap-2">
+          <span class="mono text-5xl lg:text-[56px] font-semibold text-white leading-none">3.500&thinsp;€</span>
+        </p>
+        <p class="mt-2 mono text-[12px] tracking-eyebrow uppercase text-white/50">einmalig</p>
+        <p class="mt-6 text-[15px] text-subtext leading-[1.65]">Vollständige Diagnose. Klare Roadmap.</p>
+
+        <dl class="mt-8 space-y-3 text-[15px] text-white flex-1">
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>AI-Visibility-Audit eurer Domain</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>30+ branchenspezifische Prompts</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>Wettbewerber-Benchmark</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>30-Seiten-Report</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>60-Minuten-Strategie-Call</dt></div>
+        </dl>
+
+        <a href="#call"
+           class="mt-10 inline-flex items-center justify-center gap-2 border border-white/40 text-white text-[15px] font-medium px-6 py-3.5 hover:bg-white hover:text-black transition rounded-[4px]">
+          Audit anfragen
+        </a>
+      </article>
+
+      <!-- SPRINT — empfohlen -->
+      <article class="relative bg-black border-2 border-accent p-8 lg:p-10 flex flex-col rounded-[12px]">
+        <span class="recommended-badge absolute top-0 left-8 bg-accent text-black mono text-[10px] tracking-eyebrow uppercase font-semibold px-3 py-1.5 rounded-[4px]">
+          Empfohlen
+        </span>
+        <p class="eyebrow text-accent">SPRINT</p>
+        <h3 class="mt-3 text-xl font-medium text-white">90-Tage-Aufbauprogramm</h3>
+        <p class="mt-6 flex items-baseline gap-2">
+          <span class="mono text-xl text-white/60">ab</span>
+          <span class="mono text-5xl lg:text-[56px] font-semibold text-white leading-none">22.000&thinsp;€</span>
+        </p>
+        <p class="mt-2 mono text-[12px] tracking-eyebrow uppercase text-white/50">90 Tage</p>
+        <p class="mt-6 text-[15px] text-subtext leading-[1.65]">Audit + 90-Tage-Aufbau in einem.</p>
+
+        <dl class="mt-8 space-y-3 text-[15px] text-white flex-1">
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>Audit inkludiert (Investment wird verrechnet)</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>Wöchentliche Brand-Mention-Produktion</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>Topical-Authority-Content auf eurer Domain</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>Technische LLM-Crawler-Optimierung</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>Wöchentliches Tracking-Reporting</dt></div>
+        </dl>
+
+        <a href="#call"
+           class="mt-10 inline-flex items-center justify-center gap-2 bg-accent text-black text-[15px] font-medium px-6 py-3.5 hover:bg-white transition rounded-[4px]">
           Sprint anfragen
           <i data-lucide="arrow-right" class="w-4 h-4"></i>
         </a>
       </article>
 
       <!-- RETAINER -->
-      <article class="bg-black border border-divline p-8 lg:p-10 flex flex-col">
-        <p class="mono text-xs tracking-[0.18em] text-white/50">RETAINER</p>
-        <p class="mt-8 flex items-baseline gap-2">
+      <article class="bg-black border border-divdark p-8 lg:p-10 flex flex-col rounded-[8px]">
+        <p class="eyebrow text-white/50">RETAINER</p>
+        <h3 class="mt-3 text-xl font-medium text-white">Laufende AI-Visibility-Operations</h3>
+        <p class="mt-6 flex items-baseline gap-2">
           <span class="mono text-xl text-white/60">ab</span>
-          <span class="mono text-5xl lg:text-6xl font-bold text-white leading-none">12.000&thinsp;€</span>
+          <span class="mono text-5xl lg:text-[56px] font-semibold text-white leading-none">12.000&thinsp;€</span>
         </p>
-        <p class="mt-3 mono text-xs tracking-wider text-white/50">/ MONAT &middot; AB 6 MONATEN</p>
+        <p class="mt-2 mono text-[12px] tracking-eyebrow uppercase text-white/50">/ Monat &middot; ab 6 Monaten</p>
+        <p class="mt-6 text-[15px] text-subtext leading-[1.65]">Operations nach Sprint-Setup.</p>
 
-        <p class="mt-8 text-[17px] text-white/75 leading-relaxed">
-          Kontinuierliche AI-Visibility-Operations nach Sprint-Setup. Skaliert mit Wachstum, Quarterly Reviews.
-        </p>
-
-        <ul class="mt-8 space-y-3 text-[15px] text-white/80 flex-1">
-          <li class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i>Monatliche Content-Pipeline</li>
-          <li class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i>Fortlaufendes Citation-Building</li>
-          <li class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i>Live-Tracking in allen LLMs</li>
-          <li class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i>Quarterly Strategy Reviews</li>
-        </ul>
+        <dl class="mt-8 space-y-3 text-[15px] text-white flex-1">
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>Kontinuierliche Citation-Pipeline</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>Monatliches Strategy-Call</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>Quartals-Strategy-Review</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>Direkter Operator-Kontakt</dt></div>
+          <div class="flex gap-3"><i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-1.5" stroke-width="2.5"></i><dt>Skaliert mit Wachstum</dt></div>
+        </dl>
 
         <a href="#call"
-           class="mt-10 inline-flex items-center justify-center gap-2 border border-white/40 text-white mono text-sm font-semibold px-6 py-4 hover:bg-white hover:text-black transition">
+           class="mt-10 inline-flex items-center justify-center gap-2 border border-white/40 text-white text-[15px] font-medium px-6 py-3.5 hover:bg-white hover:text-black transition rounded-[4px]">
           Retainer anfragen
-          <i data-lucide="arrow-right" class="w-4 h-4"></i>
         </a>
       </article>
     </div>
@@ -609,60 +664,66 @@
 
 
 <!-- ============================================================
-  7. ÜBER
+  7. ÜBER  (#FAFAFA)
 ============================================================ -->
-<section id="ueber" class="bg-white text-ink py-20 lg:py-32">
+<section id="ueber" class="bg-paper text-ink py-[64px] lg:py-[120px]">
   <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+    <p class="eyebrow text-accent">OPERATOR</p>
+    <h2 class="mt-6 text-4xl sm:text-5xl lg:text-[48px] font-semibold max-w-4xl">
+      Wer hinter LeventElci.de steht
+    </h2>
 
-      <div class="lg:col-span-5">
+    <div class="mt-14 lg:mt-20 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+
+      <!-- 40% -->
+      <figure class="lg:col-span-5">
         <div class="relative aspect-[4/5] w-full bg-ink overflow-hidden">
-          <img src="[LEVENT_PHOTO_URL_PLACEHOLDER]"
-               alt="Levent Elci — AI-Visibility-Operator"
-               class="absolute inset-0 w-full h-full object-cover grayscale"
+          <!-- PLACEHOLDER: PORTRAIT_IMAGE_PLACEHOLDER -->
+          <img src="PORTRAIT_IMAGE_PLACEHOLDER"
+               alt="Levent Elci — Operator von LeventElci.de"
                loading="lazy"
+               class="absolute inset-0 w-full h-full object-cover grayscale"
                onerror="this.style.display='none'" />
-          <!-- Fallback overlay if no photo yet -->
-          <div class="absolute inset-0 flex items-end p-8">
-            <span class="mono text-[10px] tracking-[0.18em] text-white/50">PORTRAIT &middot; LEVENT ELCI</span>
+          <div class="absolute inset-0 flex items-end p-8 pointer-events-none">
+            <span class="mono text-[11px] tracking-eyebrow uppercase text-white/60">
+              Levent Elci &middot; Operator
+            </span>
           </div>
         </div>
-      </div>
+      </figure>
 
+      <!-- 60% -->
       <div class="lg:col-span-7">
-        <p class="mono text-xs sm:text-sm tracking-[0.18em] text-accent mb-6">ÜBER</p>
-        <h2 class="text-4xl sm:text-5xl lg:text-[48px] font-bold leading-[1.08]">
-          Wer wir sind.
-        </h2>
-
-        <div class="mt-10 space-y-6 text-lg text-ink/80 leading-relaxed">
+        <div class="space-y-6 text-lg text-ink/85 leading-[1.65]">
           <p>
-            <strong class="text-ink">Levent Elci</strong>, Operator von LeventElci.de. Mit Sitz in Dubai, operativ in DACH.
-            Seit über [X] Jahren spezialisiert auf SEO, Content und AI-Visibility für regulierte Branchen.
+            <strong class="text-ink font-medium">Levent Elci</strong>, Operator von LeventElci.de.
+            Sitz in Dubai, operativ DACH-fokussiert.
           </p>
           <p>
-            Eigenes Portfolio aus <span class="mono text-ink font-semibold">165</span> redaktionellen Domains, eigener AI-Skill-Stack zur skalierten Content- und Mention-Produktion. Direkter Zugang zum Operator — kein Junior-Account-Manager dazwischen.
+            Über neun Jahre Spezialisierung auf Offpage-SEO, Authority-Building und
+            redaktionelle Sichtbarkeit. Heute fokussiert auf AI-Visibility: die Mechaniken,
+            die ChatGPT, Perplexity, Claude und Gemini als Trust-Signal werten.
           </p>
-          <p class="text-ink font-medium border-l-2 border-accent pl-6 py-1">
-            „Klassische Pharma-Agenturen machen Marketing. Wir machen AI-Visibility. Das ist nicht dasselbe."
+          <p>
+            Eigenes Portfolio aus <span class="mono font-medium text-ink">165</span>
+            redaktionellen Domains in DACH. Eigener Skill-Stack zur skalierten Produktion
+            von Authority-Content und Brand-Mentions. Direkter Zugang zum Operator —
+            kein Account-Manager-Layer dazwischen.
           </p>
         </div>
 
-        <!-- Mini-Facts -->
-        <dl class="mt-12 grid grid-cols-2 sm:grid-cols-3 gap-px bg-divlight border border-divlight">
-          <div class="bg-white p-5">
-            <dt class="mono text-2xl font-bold text-ink">165</dt>
-            <dd class="mt-2 text-xs text-ink/60 leading-snug">redaktionelle Domains</dd>
-          </div>
-          <div class="bg-white p-5">
-            <dt class="mono text-2xl font-bold text-ink">4</dt>
-            <dd class="mt-2 text-xs text-ink/60 leading-snug">LLMs im täglichen Tracking</dd>
-          </div>
-          <div class="bg-white p-5">
-            <dt class="mono text-2xl font-bold text-ink">DACH</dt>
-            <dd class="mt-2 text-xs text-ink/60 leading-snug">Markt-Fokus, HQ Dubai</dd>
-          </div>
-        </dl>
+        <!-- Mini-Facts pills -->
+        <ul class="mt-12 flex flex-wrap gap-3">
+          <li class="mono text-[12px] tracking-eyebrow uppercase text-inksub border border-divlight px-4 py-2 rounded-[4px] bg-white">
+            165 Domains
+          </li>
+          <li class="mono text-[12px] tracking-eyebrow uppercase text-inksub border border-divlight px-4 py-2 rounded-[4px] bg-white">
+            9+ Jahre Offpage
+          </li>
+          <li class="mono text-[12px] tracking-eyebrow uppercase text-inksub border border-divlight px-4 py-2 rounded-[4px] bg-white">
+            DACH-Fokus
+          </li>
+        </ul>
       </div>
     </div>
   </div>
@@ -670,38 +731,37 @@
 
 
 <!-- ============================================================
-  8. STUDIE-TEASER
+  8. STUDIE-TEASER  (#000000)
 ============================================================ -->
-<section id="studie" class="bg-black py-20 lg:py-32 border-t border-divline">
-  <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-    <p class="mono text-xs sm:text-sm tracking-[0.18em] text-accent mb-6">COMING SOON &middot; Q3 2026</p>
-    <h2 class="text-4xl sm:text-5xl lg:text-[48px] font-bold max-w-4xl leading-[1.08]">
-      AI-Visibility-Benchmark<br />Pharma DACH 2026.
+<section id="studie" class="bg-black py-[64px] lg:py-[96px] border-t border-divdark">
+  <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12 text-center">
+    <p class="eyebrow text-accent">COMING Q3 2026</p>
+    <h2 class="mt-6 text-4xl sm:text-5xl lg:text-[48px] font-semibold text-white max-w-4xl mx-auto">
+      AI-Visibility-Offpage-Benchmark DACH 2026
     </h2>
 
-    <p class="mt-8 text-lg sm:text-xl text-white/75 max-w-3xl leading-relaxed">
-      Wir auditieren die Top-50 OTC-Marken DACH live in ChatGPT, Perplexity, Gemini und Google AI Overviews.
-      Wer wird empfohlen, wer ist unsichtbar.
+    <p class="mt-8 text-lg lg:text-xl text-subtext max-w-[720px] mx-auto leading-[1.65]">
+      Wir auditieren die Top-100 DACH-Marken aus Pharma, Legal, Finance und SaaS live in
+      ChatGPT, Perplexity, Claude und Gemini. Wer wird empfohlen, wer ist unsichtbar.
+      Welche Offpage-Muster die zitierten Quellen gemeinsam haben.
     </p>
 
-    <form class="mt-10 lg:mt-12 max-w-2xl"
-          action="[EMAIL_CAPTURE_ENDPOINT_PLACEHOLDER]"
+    <form class="mt-10 mx-auto max-w-[480px] text-left"
+          action="EMAIL_PLACEHOLDER"
           method="POST">
-      <div class="flex flex-col sm:flex-row border border-divline">
-        <label class="sr-only" for="study-email">Email-Adresse</label>
-        <input id="study-email"
-               type="email"
-               name="email"
-               required
-               placeholder="Email-Adresse"
+      <div class="flex flex-col sm:flex-row border border-divdark rounded-[4px] overflow-hidden">
+        <label for="study-email" class="sr-only">Email-Adresse</label>
+        <input id="study-email" name="email" type="email" required
+               placeholder="Email-Adresse für Vorab-Zugang"
                class="flex-1 bg-black text-white placeholder-white/40 px-5 py-4 mono text-sm focus:outline-none focus:ring-2 focus:ring-accent" />
         <button type="submit"
-                class="bg-accent text-black mono text-sm font-semibold px-6 py-4 hover:bg-white transition">
+                class="bg-accent text-black text-[15px] font-medium px-6 py-4 hover:bg-white transition">
           Report vormerken
         </button>
       </div>
-      <p class="mt-4 mono text-xs tracking-wider text-white/40">
+      <p class="mt-4 mono text-[12px] text-white/45 leading-relaxed text-center">
         Erscheint Q3 2026. Vormerkungen erhalten den Report 7 Tage vor öffentlichem Launch.
+        Kein Newsletter, kein Spam, eine Mail wenn der Report da ist.
       </p>
     </form>
   </div>
@@ -709,76 +769,112 @@
 
 
 <!-- ============================================================
-  9. FAQ
+  9. FAQ  (#FAFAFA)
 ============================================================ -->
-<section id="faq" class="bg-white text-ink py-20 lg:py-32">
+<section id="faq" class="bg-paper text-ink py-[64px] lg:py-[120px]">
   <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-    <p class="mono text-xs sm:text-sm tracking-[0.18em] text-accent mb-6">FAQ</p>
-    <h2 class="text-4xl sm:text-5xl lg:text-[48px] font-bold leading-[1.08]">
-      Häufige Fragen.
+    <p class="eyebrow text-accent">HÄUFIGE FRAGEN</p>
+    <h2 class="mt-6 text-4xl sm:text-5xl lg:text-[48px] font-semibold">
+      Was Agenturen und Brands fragen
     </h2>
 
-    <div class="mt-14 lg:mt-20 max-w-4xl border-t border-divlight">
+    <div class="mt-14 lg:mt-20 max-w-4xl border-t border-divlight" id="faq-list">
 
-      <details class="group border-b border-divlight">
-        <summary class="flex items-start justify-between gap-6 py-7 lg:py-8">
-          <h3 class="text-xl lg:text-2xl font-semibold leading-snug">Ist das HWG-konform?</h3>
-          <span class="faq-plus mono text-2xl text-accent shrink-0 mt-1">+</span>
-        </summary>
-        <p class="pb-7 lg:pb-8 pr-10 text-[17px] text-ink/75 leading-relaxed">
-          Ja. Unsere gesamte Content-Pipeline läuft mit EFSA-Whitelist und HWG-Filter. Wir produzieren ausschließlich claims-konformen Ratgeber-Content; werbliche Aussagen sind ausgeschlossen.
-        </p>
-      </details>
+      <div class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">
+          <h3 class="text-xl lg:text-2xl font-medium leading-snug pr-6">Wir sind eine SEO-Agentur. Können wir eure Pakete als eigenen Service weiterverkaufen?</h3>
+          <span class="faq-plus shrink-0">+</span>
+        </button>
+        <div class="faq-body">
+          <p class="text-[17px] text-inksub leading-[1.7]">
+            Ja, genau dafür sind STARTER, PRO und ENTERPRISE konzipiert. Ihr verkauft AI-Visibility unter eurer Brand, wir liefern im Hintergrund. Reporting ist white-label-fähig. Eure Endkunden sehen uns nicht.
+          </p>
+        </div>
+      </div>
 
-      <details class="group border-b border-divlight">
-        <summary class="flex items-start justify-between gap-6 py-7 lg:py-8">
-          <h3 class="text-xl lg:text-2xl font-semibold leading-snug">Wie messbar ist AI-Visibility?</h3>
-          <span class="faq-plus mono text-2xl text-accent shrink-0 mt-1">+</span>
-        </summary>
-        <p class="pb-7 lg:pb-8 pr-10 text-[17px] text-ink/75 leading-relaxed">
-          Wir tracken eure Marke und 3–5 Wettbewerber täglich gegen 30+ Prompts in ChatGPT, Perplexity, Gemini und Google AI Overviews. Reporting wöchentlich mit Citation-Veränderungen, Sentiment, Wettbewerbsposition.
-        </p>
-      </details>
+      <div class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">
+          <h3 class="text-xl lg:text-2xl font-medium leading-snug pr-6">Was unterscheidet euch von klassischem Linkbuilding?</h3>
+          <span class="faq-plus shrink-0">+</span>
+        </button>
+        <div class="faq-body">
+          <p class="text-[17px] text-inksub leading-[1.7]">
+            Klassisches Linkbuilding optimiert auf Google-Rankings. Wir optimieren auf LLM-Citations. Andere Site-Auswahl-Logik, andere Content-Formate, andere Anchor-Strategie, andere Erfolgsmessung. Backlinks sind ein Nebeneffekt — nicht das Ziel.
+          </p>
+        </div>
+      </div>
 
-      <details class="group border-b border-divlight">
-        <summary class="flex items-start justify-between gap-6 py-7 lg:py-8">
-          <h3 class="text-xl lg:text-2xl font-semibold leading-snug">Wie lange bis zu ersten Ergebnissen?</h3>
-          <span class="faq-plus mono text-2xl text-accent shrink-0 mt-1">+</span>
-        </summary>
-        <p class="pb-7 lg:pb-8 pr-10 text-[17px] text-ink/75 leading-relaxed">
-          Erste ChatGPT-Empfehlungen typischerweise 30–45 Tage nach Setup, Perplexity-Citations 14–21 Tage (Perplexity indiziert frischer). Stabile Sichtbarkeit ab Tag 90.
-        </p>
-      </details>
+      <div class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">
+          <h3 class="text-xl lg:text-2xl font-medium leading-snug pr-6">Wie messt ihr den Erfolg?</h3>
+          <span class="faq-plus shrink-0">+</span>
+        </button>
+        <div class="faq-body">
+          <p class="text-[17px] text-inksub leading-[1.7]">
+            Tägliches Tracking gegen 10–30 branchenspezifische Prompts in ChatGPT, Perplexity, Claude und Google AI Overviews. Erfasst: ob die Marke zitiert wird, an welcher Position, mit welchem Sentiment, gegen welche Wettbewerber. Wöchentliches Reporting im PRO/ENTERPRISE-Paket.
+          </p>
+        </div>
+      </div>
 
-      <details class="group border-b border-divlight">
-        <summary class="flex items-start justify-between gap-6 py-7 lg:py-8">
-          <h3 class="text-xl lg:text-2xl font-semibold leading-snug">Was passiert mit unseren bestehenden SEO-Maßnahmen?</h3>
-          <span class="faq-plus mono text-2xl text-accent shrink-0 mt-1">+</span>
-        </summary>
-        <p class="pb-7 lg:pb-8 pr-10 text-[17px] text-ink/75 leading-relaxed">
-          Bleiben unberührt. AI-Visibility ist additiv, nicht ersetzend. Wir koordinieren mit eurer bestehenden SEO-Agentur oder eurem In-house-Team.
-        </p>
-      </details>
+      <div class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">
+          <h3 class="text-xl lg:text-2xl font-medium leading-snug pr-6">Wie lange bis zu ersten Ergebnissen?</h3>
+          <span class="faq-plus shrink-0">+</span>
+        </button>
+        <div class="faq-body">
+          <p class="text-[17px] text-inksub leading-[1.7]">
+            Erste Perplexity-Citations typischerweise 14–21 Tage nach Setup (Perplexity indiziert frischen Content schnell). Erste ChatGPT-Empfehlungen 30–45 Tage. Stabile, mehrfache Citations ab Tag 90. Volle Wirkung typischerweise ab Monat 6.
+          </p>
+        </div>
+      </div>
 
-      <details class="group border-b border-divlight">
-        <summary class="flex items-start justify-between gap-6 py-7 lg:py-8">
-          <h3 class="text-xl lg:text-2xl font-semibold leading-snug">Wer sind eure Kunden?</h3>
-          <span class="faq-plus mono text-2xl text-accent shrink-0 mt-1">+</span>
-        </summary>
-        <p class="pb-7 lg:pb-8 pr-10 text-[17px] text-ink/75 leading-relaxed">
-          Mittelständische DACH-Marken in Pharma, Nahrungsergänzung, Medical Devices und Health-Tech. Konkrete Cases unter NDA im Strategie-Call.
-        </p>
-      </details>
+      <div class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">
+          <h3 class="text-xl lg:text-2xl font-medium leading-snug pr-6">Funktioniert das auch in regulierten Branchen (Pharma, Legal, Finance)?</h3>
+          <span class="faq-plus shrink-0">+</span>
+        </button>
+        <div class="faq-body">
+          <p class="text-[17px] text-inksub leading-[1.7]">
+            Ja. Unser Content-Stack hat eingebaute Compliance-Filter — EFSA-Whitelist für Pharma, BORA-Konformität für Recht, regulatorische Filter für Finanz. Wir produzieren keinen Content, der Compliance verletzt. Detaillierte Branchen-Cases im Strategie-Call.
+          </p>
+        </div>
+      </div>
 
-      <details class="group border-b border-divlight">
-        <summary class="flex items-start justify-between gap-6 py-7 lg:py-8">
-          <h3 class="text-xl lg:text-2xl font-semibold leading-snug">Wo sitzt ihr?</h3>
-          <span class="faq-plus mono text-2xl text-accent shrink-0 mt-1">+</span>
-        </summary>
-        <p class="pb-7 lg:pb-8 pr-10 text-[17px] text-ink/75 leading-relaxed">
-          LeventElci HQ in Dubai, operativ DACH-fokussiert. Communication auf Deutsch und Englisch. Alle Verträge nach deutschem Recht möglich.
-        </p>
-      </details>
+      <div class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">
+          <h3 class="text-xl lg:text-2xl font-medium leading-snug pr-6">Was ist mit unserer bestehenden SEO-Arbeit?</h3>
+          <span class="faq-plus shrink-0">+</span>
+        </button>
+        <div class="faq-body">
+          <p class="text-[17px] text-inksub leading-[1.7]">
+            Bleibt unberührt. Offpage-AI-Visibility ist additiv, nicht ersetzend. Bei Agentur-Mandaten koordinieren wir mit eurer bestehenden Strategie. Bei Brands koordinieren wir mit eurer bestehenden SEO-Agentur oder eurem In-house-Team.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">
+          <h3 class="text-xl lg:text-2xl font-medium leading-snug pr-6">Müssen wir uns langfristig binden?</h3>
+          <span class="faq-plus shrink-0">+</span>
+        </button>
+        <div class="faq-body">
+          <p class="text-[17px] text-inksub leading-[1.7]">
+            AUDIT ist einmalig. SPRINT ist 90 Tage. RETAINER startet bei 6 Monaten (weil Citation-Aufbau Zeit braucht, früheres Cancel produziert keine belastbaren Ergebnisse). Bei Agentur-Paketen: monatlich kündbar mit 30-Tage-Frist nach Mindestlaufzeit von 3 Monaten.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-trigger" aria-expanded="false">
+          <h3 class="text-xl lg:text-2xl font-medium leading-snug pr-6">Wo sitzt ihr, und gilt deutsches Recht?</h3>
+          <span class="faq-plus shrink-0">+</span>
+        </button>
+        <div class="faq-body">
+          <p class="text-[17px] text-inksub leading-[1.7]">
+            LeventElci HQ in Dubai. Operativ DACH-fokussiert. Verträge nach deutschem Recht möglich. Rechnungstellung in EUR. Kommunikation auf Deutsch und Englisch.
+          </p>
+        </div>
+      </div>
 
     </div>
   </div>
@@ -786,83 +882,91 @@
 
 
 <!-- ============================================================
-  10. FINAL CTA + CALENDLY
+  10. FINAL CTA + CALENDLY  (#000000)  id=call
 ============================================================ -->
-<section id="call" class="bg-black py-20 lg:py-32 border-t border-divline">
+<section id="call" class="bg-black pt-[64px] lg:pt-[120px] pb-[60px] border-t border-divdark">
   <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-    <p class="mono text-xs sm:text-sm tracking-[0.18em] text-accent mb-6">STRATEGIE-CALL</p>
-    <h2 class="text-4xl sm:text-5xl lg:text-[56px] font-bold max-w-4xl leading-[1.04]">
-      30 Minuten. Keine Slides.<br /><span class="text-accent">Klare Diagnose.</span>
-    </h2>
+    <div class="text-center max-w-[720px] mx-auto">
+      <p class="eyebrow text-accent">STRATEGIE-CALL</p>
+      <h2 class="mt-6 text-4xl sm:text-5xl lg:text-[56px] font-semibold text-white">
+        30 Minuten. Keine Slides.<br /><span class="text-accent">Klare Diagnose.</span>
+      </h2>
+      <p class="mt-8 text-lg lg:text-xl text-subtext leading-[1.65]">
+        Im Call: Live-Test eurer Marke (oder einer Endkunden-Marke) in ChatGPT und Perplexity,
+        Wettbewerber-Snapshot, klare Diagnose ob ein Audit oder Sprint für euch Sinn macht.
+        Wenn nicht — sagen wir es. Keine Verkaufspräsentation.
+      </p>
+    </div>
 
-    <p class="mt-8 text-lg sm:text-xl text-white/75 max-w-3xl leading-relaxed">
-      Im Call: Wir machen einen Live-Test eurer Marke in ChatGPT und Perplexity, zeigen wo eure Wettbewerber stehen und ob ein Audit für euch Sinn ergibt. Keine Verkaufspräsentation.
-    </p>
-
-    <!-- Calendly inline widget -->
-    <div class="mt-12 lg:mt-16 border border-divline bg-black">
+    <!-- Calendly Inline Widget -->
+    <div class="mt-12 lg:mt-16 max-w-[1024px] mx-auto border border-divdark">
+      <!-- PLACEHOLDER: CALENDLY_URL_PLACEHOLDER -->
       <div class="calendly-inline-widget"
-           data-url="CALENDLY_URL_PLACEHOLDER?hide_event_type_details=0&background_color=000000&text_color=ffffff&primary_color=fe7520"
-           style="min-width:320px;height:720px;"></div>
+           data-url="CALENDLY_URL_PLACEHOLDER?hide_event_type_details=1&hide_gdpr_banner=1&background_color=000000&text_color=ffffff&primary_color=FE7520"
+           style="min-width:320px;height:700px;"></div>
     </div>
-    <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
 
-    <p class="mt-6 mono text-xs tracking-wider text-white/40">
-      Falls das Embed nicht lädt: schreib uns direkt an <a href="mailto:info@leventelci.de" class="text-accent hover:underline">info@leventelci.de</a>.
+    <p class="mt-6 mono text-[12px] text-white/40 text-center">
+      Falls das Embed nicht lädt: schreib direkt an
+      <a href="mailto:hello@leventelci.de" class="text-accent hover:underline">hello@leventelci.de</a>.
     </p>
   </div>
 </section>
 
 
 <!-- ============================================================
-  11. FOOTER
+  11. FOOTER  (#000000)
 ============================================================ -->
-<footer class="bg-black border-t border-divline pt-16 pb-10">
+<footer class="bg-black border-t border-divdark pt-[60px] pb-8">
   <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
     <div class="grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-16">
 
       <div>
-        <p class="mono text-base font-bold text-white">LEVENTELCI.DE</p>
-        <p class="mt-4 text-sm text-white/60 leading-relaxed max-w-xs">
-          AI-Visibility-Operator für Pharma &amp; Health DACH.
+        <p class="mono text-base font-medium text-white">LEVENTELCI.DE</p>
+        <p class="mt-4 text-sm text-subtext leading-relaxed">
+          AI-Visibility-Offpage-Operator &middot; DACH
         </p>
-        <address class="mt-6 not-italic text-sm text-white/55 leading-relaxed">
+        <p class="mt-6 mono text-[13px] text-inksub/100 leading-relaxed" style="color:#525252">
+          LeventElci.de &middot; Dubai HQ<br />
           Elci Solutions Agency FZCO<br />
           Dubai Silicon Oasis, DDP, Gebäude A1<br />
-          Dubai, Vereinigte Arabische Emirate<br />
-          <a href="mailto:info@leventelci.de" class="text-white/80 hover:text-accent transition">info@leventelci.de</a>
-        </address>
+          Dubai, VAE
+        </p>
       </div>
 
       <div>
-        <p class="mono text-xs tracking-[0.18em] text-white/40">LEGAL</p>
+        <p class="eyebrow text-white/45">LEGAL</p>
         <ul class="mt-5 space-y-3 text-sm">
-          <li><a href="/impressum" class="text-white/75 hover:text-accent transition">Impressum</a></li>
-          <li><a href="/datenschutz" class="text-white/75 hover:text-accent transition">Datenschutz</a></li>
-          <li><a href="/agb" class="text-white/75 hover:text-accent transition">AGB</a></li>
+          <li><a href="IMPRESSUM_URL" class="text-white/80 hover:text-accent transition">Impressum</a></li>
+          <li><a href="DATENSCHUTZ_URL" class="text-white/80 hover:text-accent transition">Datenschutz</a></li>
+          <li><a href="AGB_URL" class="text-white/80 hover:text-accent transition">AGB</a></li>
         </ul>
       </div>
 
       <div>
-        <p class="mono text-xs tracking-[0.18em] text-white/40">SOCIAL</p>
+        <p class="eyebrow text-white/45">KONTAKT</p>
         <ul class="mt-5 space-y-3 text-sm">
           <li>
-            <a href="[LINKEDIN_URL_PLACEHOLDER]"
-               target="_blank" rel="noopener"
-               class="inline-flex items-center gap-3 text-white/75 hover:text-accent transition">
-              <i data-lucide="linkedin" class="w-4 h-4"></i> LinkedIn
+            <a href="LINKEDIN_URL_PLACEHOLDER" target="_blank" rel="noopener"
+               class="inline-flex items-center gap-3 text-white/80 hover:text-accent transition">
+              <i data-lucide="linkedin" class="w-5 h-5"></i> LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href="mailto:hello@leventelci.de" class="inline-flex items-center gap-3 text-white/80 hover:text-accent transition">
+              <i data-lucide="mail" class="w-5 h-5"></i> hello@leventelci.de
             </a>
           </li>
         </ul>
-        <p class="mt-8 mono text-xs tracking-wider text-white/40 leading-relaxed">
+        <p class="mt-8 mono text-[12px] text-white/40">
           Zuletzt aktualisiert: <time datetime="2026-05-15">15.05.2026</time>
         </p>
       </div>
     </div>
 
-    <div class="mt-14 pt-6 border-t border-divline">
-      <p class="mono text-[11px] tracking-[0.18em] text-white/40">
-        © 2026 LEVENTELCI.DE &middot; AI-VISIBILITY OPERATOR FÜR PHARMA &amp; HEALTH
+    <div class="mt-14 pt-6 border-t border-divdark">
+      <p class="mono text-[12px] text-white/40 text-center" style="letter-spacing:0.15em;text-transform:uppercase;">
+        © 2026 LEVENTELCI.DE &middot; AI-Visibility Offpage-Operator &middot; DACH
       </p>
     </div>
   </div>
@@ -870,24 +974,83 @@
 
 
 <!-- ============================================================
-  JS — Header scroll state + Lucide init
+  JS — Header scroll · Mobile menu · Tabs · FAQ · Lucide
 ============================================================ -->
 <script>
-  // header background on scroll
+  // -- Sticky header background on scroll --
   (function () {
     var header = document.getElementById('site-header');
     function onScroll() {
-      if (window.scrollY > 24) {
-        header.classList.add('bg-black', 'border-b', 'border-divline');
+      if (window.scrollY > 40) {
+        header.classList.add('bg-black', 'border-b', 'border-divdark');
       } else {
-        header.classList.remove('bg-black', 'border-b', 'border-divline');
+        header.classList.remove('bg-black', 'border-b', 'border-divdark');
       }
     }
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
   })();
 
-  // lucide
+  // -- Mobile menu --
+  (function () {
+    var toggle = document.getElementById('menu-toggle');
+    var closeBtn = document.getElementById('menu-close');
+    var menu = document.getElementById('mobile-menu');
+    function open() { menu.classList.add('open'); toggle.setAttribute('aria-expanded', 'true'); document.body.style.overflow = 'hidden'; }
+    function close() { menu.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; }
+    toggle.addEventListener('click', open);
+    closeBtn.addEventListener('click', close);
+    document.querySelectorAll('[data-mclose]').forEach(function (a) { a.addEventListener('click', close); });
+  })();
+
+  // -- Tab switch in Programme --
+  (function () {
+    var triggers = document.querySelectorAll('.tab-trigger');
+    var panes = { agencies: document.getElementById('tab-agencies'), brands: document.getElementById('tab-brands') };
+
+    function setActive(name) {
+      triggers.forEach(function (b) {
+        var active = b.dataset.tab === name;
+        if (active) {
+          b.classList.add('bg-accent', 'text-black', 'border-accent');
+          b.classList.remove('text-white', 'border-subtext');
+        } else {
+          b.classList.remove('bg-accent', 'text-black', 'border-accent');
+          b.classList.add('text-white', 'border-subtext');
+        }
+      });
+      Object.keys(panes).forEach(function (k) {
+        if (k === name) panes[k].classList.add('active');
+        else panes[k].classList.remove('active');
+      });
+    }
+
+    triggers.forEach(function (b) {
+      b.addEventListener('click', function () { setActive(b.dataset.tab); });
+    });
+    setActive('agencies');
+  })();
+
+  // -- FAQ accordion (only one open at a time) --
+  (function () {
+    var items = document.querySelectorAll('#faq-list .faq-item');
+    items.forEach(function (item) {
+      var btn = item.querySelector('.faq-trigger');
+      btn.addEventListener('click', function () {
+        var isOpen = item.classList.contains('open');
+        items.forEach(function (i) {
+          i.classList.remove('open');
+          i.querySelector('.faq-trigger').setAttribute('aria-expanded', 'false');
+        });
+        if (!isOpen) {
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+  })();
+
+  // -- Lucide init --
   if (window.lucide) { lucide.createIcons(); }
 </script>
 
